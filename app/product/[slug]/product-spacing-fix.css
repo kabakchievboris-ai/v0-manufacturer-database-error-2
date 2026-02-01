@@ -1,0 +1,49 @@
+/* Fix for excessive spacing in product page */
+.product-page-container {
+  margin-bottom: -32px; /* More aggressive negative margin to pull up the footer */
+}
+
+footer {
+  margin-top: -16px; /* Negative margin on the footer itself */
+}
+
+/* Reduce space between sections */
+.random-recommendations-container {
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+/* Reduce padding in the load more button section */
+.load-more-button-container {
+  margin-top: 4px;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+/* Force the footer to stick to content */
+.footer-container {
+  position: relative;
+  top: -24px; /* Pull the footer up */
+}
+
+/* Remove any bottom padding from the main content */
+.main-content {
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* Eliminate any space after the button */
+.load-more-button {
+  margin-bottom: 0 !important;
+}
+
+/* Override any default margins that might be causing space */
+body {
+  --remove-space: true;
+}
+
+/* Force elements closer together */
+.product-page-container > div:last-child {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}

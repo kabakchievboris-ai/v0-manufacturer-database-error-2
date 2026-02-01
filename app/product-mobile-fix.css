@@ -1,0 +1,19 @@
+/* Add this to your globals.css or create a new CSS file and import it */
+@media (max-width: 768px) {
+  /* Force horizontal scrolling on small screens to maintain desktop layout */
+  .product-container {
+    min-width: 1024px;
+    overflow-x: auto;
+    padding-bottom: 20px;
+  }
+
+  /* Hide scrollbar for cleaner look */
+  .product-container::-webkit-scrollbar {
+    display: none;
+  }
+
+  .product-container {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+}

@@ -1,0 +1,271 @@
+/* Стилове за подобряване на мобилния изглед на продуктовата страница */
+
+/* Общи стилове за всички устройства */
+.product-card-hover {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.product-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.touch-manipulation {
+  touch-action: manipulation;
+}
+
+/* Стилове за категорийни продукти */
+.category-product-card {
+  transition: all 0.2s ease-in-out;
+}
+
+.category-product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Стилове за малки мобилни устройства (до 480px) */
+@media (max-width: 480px) {
+  .product-image-gallery {
+    margin-bottom: 1rem;
+  }
+
+  .product-thumbnails {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5rem;
+  }
+
+  .mobile-action-button {
+    min-height: 3rem;
+    font-size: 0.875rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .product-price-mobile {
+    font-size: 1.5rem;
+  }
+
+  .quantity-selector button {
+    padding: 0.5rem;
+  }
+
+  .quantity-selector span {
+    padding: 0.5rem 0.75rem;
+  }
+
+  .similar-products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+  }
+
+  .similar-product-title {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    height: 2rem;
+  }
+
+  .similar-product-price {
+    font-size: 0.875rem;
+  }
+
+  .similar-product-image {
+    height: 100px;
+  }
+
+  .review-summary {
+    flex-direction: column;
+  }
+
+  .review-average {
+    margin-bottom: 1rem;
+  }
+
+  .review-filters {
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .review-filter-button {
+    flex-shrink: 0;
+  }
+
+  .review-sort {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+}
+
+/* Стилове за средни мобилни устройства (480px - 640px) */
+@media (min-width: 481px) and (max-width: 640px) {
+  .product-image-gallery {
+    margin-bottom: 1.25rem;
+  }
+
+  .product-thumbnails {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.5rem;
+  }
+
+  .mobile-action-button {
+    min-height: 3rem;
+  }
+
+  .review-form-container {
+    padding: 1rem;
+  }
+
+  .review-stars {
+    justify-content: center;
+  }
+
+  .review-item {
+    padding: 1rem;
+  }
+
+  .review-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .review-user-info {
+    margin-bottom: 0.5rem;
+  }
+
+  .review-rating-distribution {
+    width: 100%;
+  }
+
+  .category-product-card h3 {
+    font-size: 0.75rem;
+    line-height: 1rem;
+  }
+}
+
+/* Стилове за таблети (641px - 768px) */
+@media (min-width: 641px) and (max-width: 768px) {
+  .product-image-gallery {
+    margin-bottom: 1.5rem;
+  }
+}
+
+/* Стилове за всички мобилни устройства и таблети */
+@media (max-width: 768px) {
+  .product-breadcrumbs {
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  .product-tabs-mobile {
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; /* Firefox */
+    padding-bottom: 2px;
+  }
+
+  .product-tabs-mobile::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Edge */
+  }
+}
+
+/* Стилове за по-големи екрани */
+@media (min-width: 769px) {
+  .product-image-gallery:hover {
+    transform: translateZ(0);
+  }
+}
+
+/* Фиксове за специфични елементи */
+.quantity-selector {
+  height: auto;
+  min-height: 40px;
+}
+
+.quantity-selector button,
+.quantity-selector span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Подобрения за достъпност */
+button:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Анимации */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.product-image-gallery img {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Стилове за подобни продукти */
+.similar-product-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.similar-product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Добавяме допълнително пространство за страницата на продукта */
+.pb-12 {
+  padding-top: 2rem; /* Добавяме отстъп отгоре */
+}
+
+/* Стилове за breadcrumb навигацията */
+.product-breadcrumbs {
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Update the sticky bottom bar styles to position it above the mobile bottom navigation */
+.sticky-bottom-bar {
+  position: fixed;
+  bottom: 56px; /* Position above the mobile bottom navigation which is about 56px tall */
+  left: 0;
+  right: 0;
+  background-color: white;
+  padding: 0.75rem 1rem;
+  box-shadow: 0 -4px 6px -1px rgba(0, 0, 0, 0.1);
+  z-index: 50; /* Lower z-index than the modal */
+  transition: transform 0.3s ease;
+  border-top: 1px solid #f0f0f0;
+}
+
+/* Add a class to hide the bottom bar when modal is open */
+.sticky-bottom-bar.hidden {
+  display: none !important;
+}
+
+/* Hide mobile bottom navigation when modal is open */
+.md\:hidden.fixed.bottom-0.hidden {
+  display: none !important;
+}
+
+/* Add padding to the bottom of the page to prevent content from being hidden behind the sticky bar and mobile navigation */
+.product-page-container {
+  padding-bottom: 136px; /* Account for both the sticky bar and mobile navigation */
+}
+
+/* Modal open body style */
+body.modal-open {
+  overflow: hidden;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+}
